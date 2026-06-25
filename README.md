@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/7o1i/7o1i/main/images/header.gif" width="100%" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:7B2FBE&height=200&section=header&text=Hi%20%F0%9F%91%8B%20I'm%20Anish%20Reddy&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Competitive%20Programmer&descAlignY=58&descSize=18&descColor=cccccc" width="100%" alt="Header banner" />
 </div>
 
 <h1 align="center">Hi 👋, I'm Anish Reddy</h1>
@@ -82,10 +82,6 @@
 <div align="center">
   <a href="https://github.com/24211a05l8-spec">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=24211a05l8-spec&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
-  </a>
-  <a href="https://leetcode.com/">
-    <!-- ⚠️ Replace YOUR_LEETCODE_USERNAME with your actual username below -->
-    <img src="https://leetcard.jacoblin.cool/24211A05L8?theme=dark&font=Syne&ext=heatmap" alt="LeetCode Stats" width="48%" />
   </a>
 </div>
 
